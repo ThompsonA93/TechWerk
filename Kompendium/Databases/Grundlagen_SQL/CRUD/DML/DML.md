@@ -1,8 +1,0 @@
-
-#### [[SELECT]]
-
-#### [[INSERT]]
-
-#### [[UPDATE]]
-
-#### [[DELETE]]

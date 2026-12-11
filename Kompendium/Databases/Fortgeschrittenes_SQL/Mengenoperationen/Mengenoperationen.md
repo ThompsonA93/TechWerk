@@ -1,6 +1,0 @@
-
-#### [[UNION]]
-
-#### [[INTERSECT]]
-
-#### [[EXCEPT]]

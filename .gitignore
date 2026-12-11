@@ -1,8 +1,0 @@
-# JS/TS
-node_modules
-
-# Secrets
-.env
-
-# Obsidian
-**/.obsidian

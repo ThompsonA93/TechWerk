@@ -1,7 +1,0 @@
-
-
-## [[MS_Access]]
-
-
-## [[Postgres]]
-

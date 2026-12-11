@@ -1,5 +1,0 @@
-
-#### [[EXPLAIN]]
-
-#### [[EXPLAIN ANALYZE]]
-
