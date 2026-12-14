@@ -18,9 +18,8 @@ You do not need a local Maven install; use the Maven Wrapper (`mvnw` / `mvnw.cmd
 ```
 TechWerk/                 <- repository root
 ├── compose.yaml          <- app + PostgreSQL stack
-├── .env                  <- local credentials (never committed)
 ├── Documentation/        <- Concept and notes
-└── TechWerk/             <- the Maven project (pom.xml, Dockerfile, src/)
+└── TechWerk/             <- the Maven project (pom.xml, Dockerfile, .env, src/)
 ```
 
 Run Maven commands from the inner `TechWerk/` folder and Docker Compose commands from the repository root.

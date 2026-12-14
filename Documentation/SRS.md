@@ -12,13 +12,8 @@
 
 # TechWerk — Software Specification
 
-Document Path: `/doc/specification.md`  
-Version: 0.1.0-draft  
-Last Updated: December 11, 2026  
-Target Artifact: Local-first Java workstation application (`localhost`)
-
 ## Purpose & Scope
-Codelab-DSE is a local-first, interactive learning and lab execution environment built in Java and accessed via a browser at `http://127.0.0.1:<port>`. It bridges live classroom instruction with self-paced, hands-on engineering exercises across Software Engineering, Database Systems (PostgreSQL), Java, Virtualization & Containerization, and Local AI Engineering.
+TechWerk is a local-first, interactive learning and lab execution environment built in Java and accessed via a browser at `http://127.0.0.1:<port>`. It bridges live classroom instruction with self-paced, hands-on engineering exercises across Software Engineering, Database Systems (PostgreSQL), Java, Virtualization & Containerization, and Local AI Engineering.
 
 ### Core Objectives
 - Zero Cloud Hosting Cost: Run entirely on the learner's local machine with zero server hosting fees, account signups, or external cloud database quotas.
@@ -26,22 +21,20 @@ Codelab-DSE is a local-first, interactive learning and lab execution environment
 - Curriculum Alignment & Autonomy: Support live lectures and apprentice cohorts while allowing alumni and independent learners to continue practicing offline with versioned exercise packs.
 - Modular Extensibility: Separate the core HTTP/UI runner and progress store from pluggable task runners and external content packs.
 
-
 ## System Architecture
-Codelab-DSE follows a modular monolith architecture packaged as a runnable Java application with an embedded HTTP server and static web UI.
+TechWerk follows a modular monolith architecture packaged as a runnable Java application with an embedded HTTP server and static web UI.
 
-- Loopback-Only Network Binding: The embedded web server binds strictly to 127.0.0.1 (default port 8080, automatically incrementing or configurable via --port / CODELAB_PORT on collision).
-- Process Isolation for Student Code: Student Java code and test harnesses execute in a separate child JVM process with strict wall-clock timeouts and heap limits (-Xmx), preventing infinite loops or System.exit() calls from terminating the Codelab server.
+- Loopback-Only Network Binding: The embedded web server binds strictly to 127.0.0.1 (default port 8080, automatically incrementing or configurable via --port / TECHWERK_PORT on collision).
+- Process Isolation for Student Code: Student Java code and test harnesses execute in a separate child JVM process with strict wall-clock timeouts and heap limits (-Xmx), preventing infinite loops or System.exit() calls from terminating the TechWerk server.
 - Ephemeral / Transactional Database State: SQL tasks run inside isolated schemas or rolled-back transactions (or disposable Testcontainers/local Postgres databases) seeded per task run so exercises remain deterministic and repeatable.
 - Content-Engine Decoupling: Exercise definitions live outside the compiled application binary inside structured Exercise Packs, allowing new courses and modules to be added without recompiling Java sources.
-
 
 ## Functional Requirements
 
 ### Exercise Pack & Task Management
 - Pack Discovery: On startup, the application scans configured pack directories (./packs by default) and indexes valid exercise packs and tasks.
 - Task Metadata: Each task defines an ID, module/topic, difficulty, title, Markdown instructions, starter artifacts, hints, and runner configuration.
-- Progress Persistence: Learner attempts, submission timestamps, pass/fail status, and saved drafts persist locally in a lightweight embedded database (e.g., SQLite or H2 file store) under ~/.codelab-dse/progress.db.
+- Progress Persistence: Learner attempts, submission timestamps, pass/fail status, and saved drafts persist locally in a lightweight embedded database (e.g., SQLite or H2 file store) under ~/.TechWerk/progress.db.
 - Export & Reset: Learners can reset individual task state or export a portable JSON progress report if they choose to share completion status with an instructor.
 
 ### Task Runners
