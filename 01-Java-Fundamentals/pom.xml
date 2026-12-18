@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  pom.xml = Project Object Model (die Bauanleitung für Maven).
+  Maven liest diese Datei, um zu wissen:
+  1. Wie dieses Projekt heißt (Koordinaten).
+  2. Welche Java-Version und Zeichenkodierung genutzt werden.
+  3. Welche Zusatzbibliotheken (z. B. JUnit zum Testen) heruntergeladen werden.
+  4. Welche Werkzeuge (Plugins) beim Bauen und Testen helfen.
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <!-- Formatversion der POM-Struktur (in Maven standardmäßig 4.0.0). -->
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- Projekt-Identität (Koordinaten): -->
+    <!-- Gruppe: meist umgekehrte Domain/Organisation. -->
+    <groupId>at.thauer</groupId>
+    <!-- Name dieses konkreten Moduls/Projekts. -->
+    <artifactId>01-Java-Fundamentals</artifactId>
+    <!-- Stand/Version des Moduls (z. B. 1.0, 1.1). -->
+    <version>1.0</version>
+
+    <!-- Zentrale Einstellungen für den Build-Prozess. -->
+    <properties>
+        <!-- Java-Version, in der dein Quellcode geschrieben ist. -->
+        <maven.compiler.source>26</maven.compiler.source>
+        <!-- Java-Version, für die der übersetzte Code (Bytecode) passen muss. -->
+        <maven.compiler.target>26</maven.compiler.target>
+        <!-- UTF-8 sorgt dafür, dass Umlaute (ä, ö, ü, ß) beim Kompilieren nicht kaputtgehen. -->
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <!-- Externe Bibliotheken, die dein Projekt benötigt. -->
+    <dependencies>
+        <!-- Source: https://mvnrepository.com/artifact/org.junit.jupiter/junit-jupiter-api -->
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <!-- Nur die API (Annotationen wie @Test, Assertions). Zum Ausführen braucht Maven
+                 in der Regel zusätzlich die Engine/Aggregator-Abhängigkeit (siehe Hinweis unten). -->
+            <artifactId>junit-jupiter-api</artifactId>
+            <version>6.1.3</version>
+            <!-- scope=test: Nur für Tests im Ordner src/test/java gedacht, nicht fürs fertige Programm. -->
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <!-- Zusatzwerkzeuge, die Maven während des Builds ausführt. -->
+    <build>
+        <plugins>
+            <!-- Source: https://mvnrepository.com/artifact/org.apache.maven.plugins/maven-surefire-plugin -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <!-- Surefire ist das Plugin, das Unit-Tests bei "mvn test" findet und ausführt. -->
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.6.1</version>
+            </plugin>
+        </plugins>
+    </build>
+</project>
