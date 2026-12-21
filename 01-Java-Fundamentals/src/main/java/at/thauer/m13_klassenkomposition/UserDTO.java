@@ -1,4 +1,4 @@
-package at.thauer.m13_oop;
+package at.thauer.m13_klassenkomposition;
 
 /**
  * Enthält die Daten eines Benutzers: ID, Name, E-Mail-Adresse und Status.

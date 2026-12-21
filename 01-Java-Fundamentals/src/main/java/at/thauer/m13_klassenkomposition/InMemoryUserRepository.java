@@ -1,6 +1,5 @@
-package at.thauer.m13_oop;
+package at.thauer.m13_klassenkomposition;
 
-import java.util.ArrayList;
 import java.util.List;
 
 /**

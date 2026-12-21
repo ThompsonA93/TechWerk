@@ -1,4 +1,4 @@
-package at.thauer.m13_oop;
+package at.thauer.m13_klassenkomposition;
 
 /**
  * Implementiere die Anwendungslogik zur Verwaltung von Benutzern.

@@ -1,4 +1,4 @@
-package at.thauer.m13_oop;
+package at.thauer.m13_klassenkomposition;
 
 /**
  * Startet die Anwendung und demonstriert die Benutzer-Use-Cases.
@@ -12,6 +12,9 @@ package at.thauer.m13_oop;
 public class App {
 
     public static void main(String[] args) {
+
+
+        /*  Erwartete Implementierung
         UserRepository repository = new InMemoryUserRepository();
         UserService service = new UserService(repository);
 
@@ -42,5 +45,6 @@ public class App {
             System.out.println("Benutzer konnte nicht gelöscht werden: "
                     + e.getMessage());
         }
+        */
     }
 }

@@ -6,12 +6,10 @@ import java.util.Scanner;
  * Einstiegsprogramm {@code InputOutput}: Zeigt, wie ein Java-Programm Text von der Tastatur
  * einliest und mit einer Begrüßung wieder ausgibt.
  *
- * <ul>
- *   <li><b>Paket ({@code package}):</b> Wie ein Ordner, damit Java Klassen sauber sortieren kann.</li>
- *   <li><b>Import ({@code import}):</b> Holt ein fertiges Werkzeug (hier {@code Scanner}) ins Programm.</li>
- *   <li><b>Klasse ({@code class}):</b> Der Bauplan oder Rahmen, in dem Java-Code steht.</li>
- *   <li><b>Startmethode ({@code main}):</b> Der Einstiegspunkt, an dem das Ausführen beginnt.</li>
- * </ul>
+ * Paket ({@code package}): Wie ein Ordner, damit Java Klassen sauber sortieren kann.
+ * Import ({@code import}): Holt ein fertiges Werkzeug (hier {@code Scanner}) ins Programm.
+ * Klasse ({@code class}): Der Bauplan oder Rahmen, in dem Java-Code steht.
+ * Startmethode ({@code main}): Der Einstiegspunkt, an dem das Ausführen beginnt.
  */
 public class InputOutput {
 
@@ -19,8 +17,9 @@ public class InputOutput {
      * Startpunkt des Programms. Wartet auf eine Textzeile aus der Standardeingabe (Tastatur)
      * und gibt {@code "Hello <Eingabe>"} auf der Standardausgabe (Konsole) aus.
      *
-     * <p>Hinweis: In vielen älteren Lehrbüchern steht dort {@code public static void main(String[] args)}.
-     * In neueren Java-Versionen ist die verkürzte Form ohne Parameter möglich.</p>
+     * Hinweis: In vielen älteren Lehrbüchern steht dort
+     * {@code public static void main(String[] args)}. In neueren Java-Versionen ist die
+     * verkürzte Form ohne Parameter möglich.
      */
     public static void main() {
 

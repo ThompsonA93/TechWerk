@@ -1,4 +1,4 @@
-package at.thauer.m13_oop;
+package at.thauer.m13_klassenkomposition;
 
 /**
  * Wird ausgelöst, wenn ein Use-Case einen Benutzer anhand seiner ID

@@ -1,26 +1,33 @@
 package at.thauer.m00_programs;
 
+import java.util.Scanner;
+
 /**
  * Untersuche Exit-Codes eines Java-Programms.
  *
- * Teil 1:
- *      Gib eine Erfolgsmeldung aus und beende das Programm mit Exit-Code 0.
- *
- * Teil 2:
- *      Simuliere einen Fehler, gib eine Fehlermeldung aus und beende das
- *      Programm mit einem Exit-Code ungleich 0, zum Beispiel 1.
- *
- * Führe das Programm im Terminal aus und ermittle den Exit-Code des
- * zuletzt gestarteten Programms. Vergleiche die beiden Ergebnisse.
- *
- * Hinweis: Ein normal beendetes Java-Programm liefert üblicherweise
- * den Exit-Code 0. System.exit(code) beendet die laufende JVM; Code
- * nach diesem Aufruf wird nicht ausgeführt.
- *
- * Erweiterung:
- *      Lies eine Zahl ein. Ist sie positiv, beende das Programm mit
- *      Exit-Code 0. Ist sie nicht positiv, gib eine Fehlermeldung aus
- *      und beende es mit Exit-Code 1.
+ * Gibt der Benutzer eine positive Zahl ein, endet das Programm mit Exit-Code 0.
+ * Bei einer Zahl kleiner oder gleich 0 endet es mit Exit-Code 1.
  */
 public class ExitCodes {
+
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("Gib eine Zahl ein: ");
+
+        if (!scanner.hasNextInt()) {
+            System.err.println("Fehler: Bitte eine ganze Zahl eingeben.");
+            System.exit(1);
+        }
+
+        int zahl = scanner.nextInt();
+
+        if (zahl > 0) {
+            System.out.println("Erfolg: Die Zahl ist positiv.");
+            System.exit(0);
+        } else {
+            System.err.println("Fehler: Die Zahl ist nicht positiv.");
+            System.exit(1);
+        }
+    }
 }
