@@ -13,7 +13,7 @@ Jeder Themenbereich enthält kurze Erklärungen, Codebeispiele, Übungen und wei
 ## 0x - Programmierung mit Java
 
 - 01: Grundlagenprogrammierung - Syntax und Semantik von Java-Programmen, Kontrollstrukturen, Objektorientierung, Fehlerbehandlung, Logging, Grundlagen der Nebenläufigkeit.
-- 02: Netzwerkprogrammierung - Nebenläufigkeit, Sockets, Webverbindungen und Protokolle.
+- 02: Netzwerkprogrammierung - Nebenläufigkeit, Sockets, Verbindungen und Protokolle.
 - 03: Softwarearchitektur - Clean Code, Testen, und strukturierter Aufbau wartbarer Anwendungen.
 - 04: Buildmanagement - Projektstruktur, Abhängigkeitsmanagement und Paketierung.
 - 05: Komplexitätstheorie - Laufzeit- und Speicherperformanz von Datenstrukturen, Algorithmen.
@@ -30,9 +30,8 @@ Jeder Themenbereich enthält kurze Erklärungen, Codebeispiele, Übungen und wei
 
 - 21: Linux/Bash - Shell-Grundlagen, Pipes, Skripting, Benutzer/Gruppen, Dateirechte, und SSH in Linux.
 - 22: Windows/PowerShell - Systemverwaltung, Pipelining und Automatisierung einfacher Aufgaben unter Windows.
-- 23: Netzwerkgrundlagen - DNS, HTTP/HTTPS, TLS-Zertifikate, Ports, Firewalls und Debugging.
-- 24: Virtualisierung - Erstellen, Konfigurieren und Nutzen virtueller Maschinen.
-- 25: Containerisierung - Images, Container-Lifecycle, Docker Compose, Volumes und Container-Networking.
+- 23: Virtualisierung - Erstellen, Konfigurieren und Nutzen virtueller Maschinen.
+- 24: Containerisierung - Images, Container-Lifecycle, Docker Compose, Volumes und Container-Networking.
 
 ## 3x - DevOps
 
