@@ -12,32 +12,31 @@ Jeder Themenbereich enthält kurze Erklärungen, Codebeispiele, Übungen und wei
 
 ## 0x - Programmierung mit Java
 
-- 01: Grundlagenprogrammierung - Syntax und Semantik von Java-Programmen, Kontrollstrukturen, Objektorientierung, Fehlerbehandlung (Exceptions), Logging sowie Grundlagen der Nebenläufigkeit.
-- 02: Netzwerktechnologien - Vertiefung der Nebenläufigkeit (Threads, Executors, asynchrone Abläufe), Sockets, Webverbindungen (HTTP/HTTPS) und Protokolle.
-- 03: Softwarearchitekturen - Clean Code, Testen (Unit-Tests, TDD) und strukturierter Aufbau wartbarer Anwendungen.
-- 04: Build-Tools & Abhängigkeiten - Projektstruktur, Dependency-Management und Paketierung mit Maven oder Gradle.
-- 05: Komplexitätstheorie - Datenstrukturen, Algorithmen und deren Laufzeit- bzw. Speicherperformanz.
-- 06: Kryptografie - Sichere Nutzung bestehender Bibliotheken (JCA): Hashing, symmetrische/asymmetrische Verschlüsselung, Key Exchange und Signaturen.
+- 01: Grundlagenprogrammierung - Syntax und Semantik von Java-Programmen, Kontrollstrukturen, Objektorientierung, Fehlerbehandlung, Logging, Grundlagen der Nebenläufigkeit.
+- 02: Netzwerkprogrammierung - Nebenläufigkeit, Sockets, Webverbindungen und Protokolle.
+- 03: Softwarearchitektur - Clean Code, Testen, und strukturierter Aufbau wartbarer Anwendungen.
+- 04: Buildmanagement - Projektstruktur, Abhängigkeitsmanagement und Paketierung.
+- 05: Komplexitätstheorie - Laufzeit- und Speicherperformanz von Datenstrukturen, Algorithmen.
+- 06: Kryptografie - Hashing, symmetrische/asymmetrische Verschlüsselung, Key Exchange und Signaturen.
 
 ## 1x - Datenbanken mit Postgres
 
-- 11: Datenbankgrundlagen - Datentypen, DDL/DML, CRUD, Filtern, Sortieren, Gruppieren und Limitieren sowie Joins, Unions, Subqueries und CTEs.
-- 12: Datenbankobjekte & Performance - Schemas, Views, Indizes (B-Tree, GIN, GiST), Abfragepläne (`EXPLAIN ANALYZE`) und Optimierung.
-- 13: Datenbankprogrammierung & Transaktionen - Functions, Procedures, Trigger sowie ACID, Isolation Levels, Locks und MVCC.
-- 14: Administration, Sicherheit & Migrationen - Arbeit mit `psql`, Rollen und Rechte (Least Privilege), Backup/Restore (`pg_dump`/`pg_restore`) und schema-versionierte Migrationen (z. B. Flyway).
+- 11: Datenbankgrundlagen - Datentypen, DDL/DML, CRUD, Filtern, Sortieren, Gruppieren, sowie Joins, Unions, Subqueries und CTEs.
+- 12: Datenbankoptimierung - Schemas, Views, Indizes, Abfragepläne.
+- 13: Datenbankprogrammierung - Functions, Procedures, Trigger sowie ACID, Isolation Levels, Locks und MVCC.
+- 14: Datenbankbetrieb - Arbeit mit `psql`, Rollen und Rechte, Backup/Restore und schema-versionierte Migrationen.
 
 ## 2x - Betriebssysteme & Kommandozeile
 
-- 21: Linux Bash & Systemverwaltung - Shell-Grundlagen, Pipes, Skripting, Benutzer/Gruppen, Dateirechte, `systemd`/`journalctl` und SSH.
-- 22: Windows PowerShell - Systemverwaltung, Pipelining und Automatisierung einfacher Aufgaben unter Windows.
-- 23: Netzwerk-Grundlagen für Admins & Devs - DNS, HTTP/HTTPS, TLS-Zertifikate, Ports, Firewalls und Debugging mit `curl`, `ss` und `dig`.
-- 24: Virtualisierung mit Hyper-V - Erstellen, Konfigurieren und Nutzen virtueller Maschinen (inkl. Ressourcen- und Netzwerkgrenzen).
-- 25: Containerisierung mit Docker - Images, Container-Lifecycle, Docker Compose, Volumes und erweitertes Container-Networking.
+- 21: Linux/Bash - Shell-Grundlagen, Pipes, Skripting, Benutzer/Gruppen, Dateirechte, und SSH in Linux.
+- 22: Windows/PowerShell - Systemverwaltung, Pipelining und Automatisierung einfacher Aufgaben unter Windows.
+- 23: Netzwerkgrundlagen - DNS, HTTP/HTTPS, TLS-Zertifikate, Ports, Firewalls und Debugging.
+- 24: Virtualisierung - Erstellen, Konfigurieren und Nutzen virtueller Maschinen.
+- 25: Containerisierung - Images, Container-Lifecycle, Docker Compose, Volumes und Container-Networking.
 
 ## 3x - DevOps
 
-- 31: Git & GitHub - Branching-Strategien, Issues, Pull Requests und saubere Review-Workflows.
-- 32: CI mit GitHub Actions - Automatisierte Workflows in `.github/workflows` für Build, Linting und automatisierte Tests.
-- 33: Secrets & Konfiguration - Trennung von Code und Konfiguration (`.env`-Handling), GitHub Secrets und grundlegende Token-Sicherheit.
-- 34: Package & Release - Automatisiertes Versionieren, Changelog-Erstellung und Veröffentlichen eigener Artefakte/Releases über GitHub.
-
+- 31: Versionsverwaltung - Kollaboration, Branching-Strategien, Issues, Pull Requests und Review-Workflows.
+- 32: CI/CD - Automatisierte Workflows für Build, Linting und automatisierte Tests.
+- 33: Konfigurationsmanagement - Trennung von Code und Konfiguration, GitHub Secrets und grundlegende Token-Sicherheit.
+- 34: Releasemanagement - Automatisiertes Versionieren, Changelog-Erstellung und Veröffentlichen eigener Artefakte/Releases über GitHub.
